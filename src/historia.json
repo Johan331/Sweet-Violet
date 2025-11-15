@@ -1,0 +1,41 @@
+{
+  "capitulos": {
+    "cap1": {
+      "inicio": {
+        "texto": "En Las Vegas, huyes del FBI por un asesinato que no cometiste. Sirenas suenan. ¿Qué haces?",
+        "imagen": "/assets/crime-scene.gif",
+        "musica": "/assets/trip-hop.mp3",
+        "opciones": [
+          { "texto": "Esconderte en un club", "siguiente": "club" },
+          { "texto": "Robar un auto", "siguiente": "huida" },
+          { "texto": "Enfrentar policía", "siguiente": "finalMalo" },
+          { "texto": "Llamar contacto", "siguiente": "mafia" }
+        ]
+      },
+      "club": {
+        "texto": "Encuentras un aliado... Continúa al cap2.",
+        "imagen": null,
+        "musica": null,
+        "opciones": []
+      },
+      "huida": {
+        "texto": "Robas un auto y escapas por el desierto...",
+        "imagen": null,
+        "musica": null,
+        "opciones": []
+      },
+      "mafia": {
+        "texto": "Tu contacto te da un nuevo pasaporte...",
+        "imagen": null,
+        "musica": null,
+        "opciones": []
+      },
+      "finalMalo": {
+        "texto": "Te capturan. Fin.",
+        "imagen": "/assets/arresto.jpg",
+        "musica": null,
+        "opciones": []
+      }
+    }
+  }
+}
